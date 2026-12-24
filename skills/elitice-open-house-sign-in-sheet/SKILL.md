@@ -1,7 +1,7 @@
 ---
 name: elitice-open-house-sign-in-sheet
 description: "Makes an open house sign-in sheet and the follow-up for everyone who signed it. Use before an open house, or the evening after with a list of visitors."
-license: "Free to use in your own work. Not for resale."
+license: "MIT"
 metadata:
   author: Elitice
   source: "https://www.elitice.com/templates/open-house-sign-in-sheet"

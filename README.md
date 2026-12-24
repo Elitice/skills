@@ -64,4 +64,4 @@ Choose the ones you need from the list. In the Claude app, open a skill's page b
 
 ## License
 
-Free to use in your own work. Please don't resell the files or publish them as your own. See [LICENSE.md](LICENSE.md).
+Free to use in your own work. Please don't resell the files or publish them as your own. See [LICENSE.md](LICENSE.md). The open house sign-in sheet is the exception: that one is under the [MIT License](skills/elitice-open-house-sign-in-sheet/LICENSE.txt).
