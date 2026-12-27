@@ -9,6 +9,18 @@
   },
   "homepage": "https://www.elitice.com/skills",
   "repository": "https://github.com/Elitice/skills",
+  "documentationUrl": "https://github.com/Elitice/skills#readme",
+  "supportUrl": "https://github.com/Elitice/skills/issues",
+  "privacyPolicyUrl": "https://www.elitice.com/privacy",
+  "termsOfServiceUrl": "https://www.elitice.com/terms",
   "license": "SEE LICENSE IN LICENSE.md",
-  "keywords": ["real estate", "car dealer", "luxury", "commission", "consignment", "calculator", "sales"]
+  "keywords": [
+    "real estate",
+    "car dealer",
+    "luxury",
+    "commission",
+    "consignment",
+    "calculator",
+    "sales"
+  ]
 }
