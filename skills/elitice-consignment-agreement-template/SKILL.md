@@ -61,13 +61,13 @@ Use one page for each piece. Copy it and fill in the marked words. Ask a lawyer 
 > Reference and serial number: [numbers]
 > Comes with: [box, papers, receipts, service records]
 > Condition: [what you both see], photographed today
-> Insured value: $[amount]
+> Insured value: [$ amount]
 >
 > OWNERSHIP
 > The piece stays the owner's until a buyer has paid for it in full. The owner confirms that it's theirs to sell, that nothing is owed on it, and that they've told the dealer about any repair or replaced part they know of.
 >
 > PRICE
-> The dealer offers it for $[asking price]. After [30] days the dealer may ask $[second price]. The dealer won't sell it for less than $[lowest price] unless the owner agrees in writing.
+> The dealer offers it for [$ asking price]. After [30] days the dealer may ask [$ second price]. The dealer won't sell it for less than [$ lowest price] unless the owner agrees in writing.
 >
 > FEE AND COSTS
 > The dealer keeps [percent]% of the sale price, before sales tax. Other costs, such as service or authentication, are only charged if the owner agreed to them in writing. Agreed today: [costs, or none].
