@@ -22,7 +22,7 @@ Use what's already in the conversation. If that's enough for a first answer, giv
 
 ## Steps
 
-1. Collect the numbers. If someone gives only a price, use the starting values below and say which ones you assumed.
+1. Collect the numbers. If someone gives only a price, use the starting values below and say which ones you assumed. If they give the rate for their own side, start at your side: sale price × that rate.
 2. Calculate in the order given, without rounding until the end.
 3. Show every line from total commission to take-home, then what's left after tax.
 4. Offer one comparison: the same sale at another split, or without the referral fee.

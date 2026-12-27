@@ -23,7 +23,7 @@ Use what's already in the conversation. If that's enough for a first answer, giv
 ## Steps
 
 1. Find out whether they need a license at all, with the state's own line for how many cars.
-2. For the 15 states under Reference, start from those figures and open the state's page they link to: it has the place, the hours, the papers and the steps. Can't open it? Ask them to paste it. For any other state, look at the motor vehicle department's own page, or say that you can't and what to look up there.
+2. For the 15 states under Reference, work from those figures. Each state links to a page with the place, the hours, the papers and the steps: give them that link and offer to open it. Only open it if they say yes. For any other state, say what to look up on the motor vehicle department's own page, or work from the text they paste.
 3. Put zoning first. Don't plan anything that costs money before the city has answered.
 4. Make the plan: each step with what to do, who to ask and what proves it's done.
 5. List the costs in two groups: known, with the source, and still to ask for.
@@ -40,6 +40,7 @@ Use what's already in the conversation. If that's enough for a first answer, giv
 - Write in short, plain sentences, the way the person talks. No sales clichés.
 - Rules on commission, calling, privacy, contracts and tax differ by place. Say so when it matters, and point to a professional.
 - Rules and fees change. Give the source and the date for each, and tell them to check it with the state before they pay.
+- It's a plan to check, not legal advice. The state's licensing office or a lawyer has the last word.
 - Don't use figures from companies that sell bonds or courses without checking them.
 
 ## Reference

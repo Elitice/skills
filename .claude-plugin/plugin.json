@@ -1,0 +1,14 @@
+{
+  "name": "elitice",
+  "displayName": "Elitice skills",
+  "version": "1.0.0",
+  "description": "Twelve skills for real estate agents, car dealers and people who sell watches and jewelry: work out commission, seller proceeds, lease vs buy and staff costs, fill in a consignment agreement, and get US rules in plain words.",
+  "author": {
+    "name": "Elitice",
+    "url": "https://www.elitice.com"
+  },
+  "homepage": "https://www.elitice.com/skills",
+  "repository": "https://github.com/Elitice/skills",
+  "license": "SEE LICENSE IN LICENSE.md",
+  "keywords": ["real estate", "car dealer", "luxury", "commission", "consignment", "calculator", "sales"]
+}

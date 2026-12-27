@@ -22,7 +22,7 @@ Use what's already in the conversation. If that's enough for a first answer, giv
 
 ## Steps
 
-1. Fill in what you know. Leave every other bracket in place, and list them at the end.
+1. Fill in what you know. Leave every other bracket in place, and list them at the end. A number in brackets, such as [30] days, is a suggestion: keep it, and say it can change.
 2. Check that all three prices are there, and that the lowest price minus the fee is an amount the owner has seen.
 3. If you're checking an existing agreement, compare it with the parts under Reference and say what's missing: insurance, separate money and the way back are missing most.
 4. Write a five-sentence version the owner can read in a minute.
@@ -38,7 +38,8 @@ Use what's already in the conversation. If that's enough for a first answer, giv
 - Use only facts you were given. Never make up prices, sales, names or laws. Leave a [blank] and say what's missing.
 - Write in short, plain sentences, the way the person talks. No sales clichés.
 - Rules on commission, calling, privacy, contracts and tax differ by place. Say so when it matters, and point to a professional.
-- It's a starting point. Say once that a lawyer in their state should read it.
+- It's a starting point. Say once that a lawyer in their state should read it before anyone signs.
+- If the owner gets a text you wrote, remind the dealer to read it first and to say that AI helped.
 - Don't invent a license number, a value or a serial number.
 
 ## Reference

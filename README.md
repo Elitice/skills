@@ -4,17 +4,16 @@ Twelve free [Agent Skills](https://agentskills.io) for real estate agents, car d
 
 They're plain text files. They run no code and need no account or key.
 
-## Install
+## Use it
 
-```bash
-npx skills add elitice/skills
-```
-
-Choose the ones you need from the list. In the Claude app, open a skill's page below, download the file for Claude and add it under your skills.
+- **In Claude:** add the plugin and you have all twelve. Then ask your question, and Claude picks the skill that fits.
+- **One skill:** open its page below, download the file for Claude and add it under your skills.
+- **In another AI tool:** run `npx skills add elitice/skills` and choose the ones you need.
 
 ## Try it
 
 - "I sold a home for $640,000 at 2.5% and my split is 70/30. What do I take home?"
+- "Is it cheaper to lease or buy a $45,000 car if I keep it for six years?"
 - "I want to sell used cars from a small lot in Ohio. What do I need?"
 - "Fill in a consignment agreement for a steel watch I'm selling for a client."
 
@@ -52,11 +51,25 @@ Choose the ones you need from the list. In the Claude app, open a skill's page b
 | --- | --- | --- |
 | [Employee cost calculator](skills/elitice-employee-cost-calculator/SKILL.md) | What a US employee costs in a year | [Open](https://www.elitice.com/tools/employee-cost-calculator) |
 
-## Good to know
+## What happens with your numbers
 
-- The results are estimates from the numbers you give. Rules on commissions, contracts, licenses and tax differ from place to place, so check what applies to you.
-- An AI can get things wrong. Read what it writes before you send it.
-- Something wrong or out of date? Open an issue.
+- The skills only give Claude instructions and reference text. They connect to nothing, store nothing and send us nothing.
+- Seven calculators can write a link to the same calculator on elitice.com, with your numbers in it. Nothing happens until someone opens that link. Then the page fills in those numbers. Don't want a link? Say so.
+- The dealer license skill links to a page for each state. Claude opens one only if you say yes.
+- What we do with visits to the site is in our [privacy policy](https://www.elitice.com/privacy).
+
+## Before you rely on it
+
+- The results are estimates from the numbers you give. They aren't legal, tax or financial advice.
+- Rules on commissions, contracts, licenses and tax differ from place to place, so check what applies to you.
+- Have a lawyer in your state read an agreement before anyone signs it.
+- An AI can get things wrong. Read what it writes before you send it to a client, and tell them AI helped.
+
+## If something doesn't work
+
+- **Claude doesn't use the skill:** name it, for example "use the Elitice lease vs buy calculator".
+- **A result looks wrong:** ask which numbers it assumed, and give your own.
+- **Something is wrong or out of date:** open an issue here, or write to hello@elitice.com. Use that address for security problems too.
 
 ## Who made this
 
