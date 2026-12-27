@@ -2,13 +2,12 @@
 
 Twelve free [Agent Skills](https://agentskills.io) for real estate agents, car dealers and people who sell watches, jewelry and other luxury pieces. They work out the numbers, fill in the paperwork and explain the rules in plain words.
 
-They're plain text files. They run no code and need no account or key.
+They're plain text files, with no code in them. You don't need an account or a key.
 
 ## Use it
 
 - **In Claude:** add the plugin and you have all twelve. Then ask your question, and Claude picks the skill that fits.
-- **One skill:** open its page below, download the file for Claude and add it under your skills.
-- **In another AI tool:** run `npx skills add elitice/skills` and choose the ones you need.
+- **One skill, or another AI:** open the skill's page below and choose "Use it with your AI".
 
 ## Try it
 
